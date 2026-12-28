@@ -1,6 +1,6 @@
 # AIRINK — 필기 의도를 예측하는 비접촉 입력 보조 시스템
 
-EE362 Project 2 · 남현승
+남현승
 
 HUSKYLENS가 추적한 손 좌표를 DE2 FPGA(Cyclone II)와 Windows PC에서 처리해, 공중에 쓰는 숫자 0~3(단일 획)을 분류하고 필요하면 자동 완성 후보를 제안합니다.
 

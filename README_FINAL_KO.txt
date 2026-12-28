@@ -1,5 +1,5 @@
 AIRINK — 작업자의 필기 의도를 예측하는 비접촉 입력 보조 시스템
-EE362 Project 2 / 남현승
+남현승
 
 [구성]
 DE2 (Cyclone II EP2C35) + HUSKYLENS + Windows PC. 숫자 0~3 단일 획.
