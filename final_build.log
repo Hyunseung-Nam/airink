@@ -1,0 +1,37 @@
+{
+  "samples": 31,
+  "templates": 124,
+  "baseline": [
+    17,
+    15,
+    22,
+    21
+  ],
+  "geometry": [
+    18,
+    17,
+    21,
+    26
+  ],
+  "n": [
+    31,
+    31,
+    31,
+    31
+  ],
+  "offered": [
+    24,
+    16,
+    15,
+    2
+  ],
+  "correct_offer": [
+    15,
+    11,
+    12,
+    1
+  ],
+  "feature_layout": "36 position + 12 geometry; fixed weighting",
+  "validation": "stroke-level LOOCV, heuristic design on known dataset, not independent validation"
+}
+Firmware words: 54

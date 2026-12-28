@@ -1,0 +1,3 @@
+PASS: 35 queries, both machine-code paths match reference nearest template.
+Example scalar retired instructions: 81860; accelerated functional-model instructions: 1012 (accelerator wait not modeled).
+No RTL or hardware cycle measurement in this test.

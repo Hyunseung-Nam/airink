@@ -1,0 +1,10 @@
+AIRINK Project 2 — Verilog-2001 source cleanup
+PASS: Nine synthesizable RTL .v files and one testbench .v; no .sv files.
+PASS: Quartus QPF/QSF/SDC references, top-level name and Verilog file inventory.
+PASS: Python source syntax (AST parse).
+PASS: Keepalive packet bytes and decoded telemetry values match the original Python protocol in tested cases.
+PASS: Firmware functional model, 35 queries; scalar and accelerator paths match reference.
+PASS: Original model ROM, templates, dataset, firmware words and PPT byte-for-byte preserved.
+NOT RUN: Icarus Verilog RTL elaboration/simulation (tool not installed in this environment).
+NOT RUN: Quartus synthesis, timing, physical board re-test, UVM.
+Note: source-level checks are not a substitute for an HDL compiler or board verification.
